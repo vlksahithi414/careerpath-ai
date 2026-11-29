@@ -3,7 +3,7 @@
 // The API key is read ONLY from the environment on the server and is never sent to the browser.
 
 const BASE = () => process.env.GEMINI_API_BASE || 'https://generativelanguage.googleapis.com/v1beta';
-const MODEL = () => process.env.GEMINI_MODEL || 'gemini-2.5-flash';
+const MODEL = () => process.env.GEMINI_MODEL || 'gemini-3.8-flash';
 
 function isLive() {
   const key = (process.env.GEMINI_API_KEY || '').trim();
