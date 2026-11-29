@@ -6,7 +6,7 @@
 
 | | |
 |---|---|
-| 🎥 **Demo video** | **[ADD YOUR GOOGLE DRIVE VIDEO LINK HERE BEFORE SUBMITTING]** |
+| 🎥 **Demo video** | **[]** |
 | 💻 **Run it** | `cp .env.example .env` → add `GEMINI_API_KEY` → `npm start` → open http://localhost:3000 |
 
 ---
